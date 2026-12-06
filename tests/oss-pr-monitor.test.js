@@ -3,7 +3,11 @@ import * as core from "@actions/core";
 import { run } from "../src/oss-pr-monitor";
 import * as errors from "../src/errors";
 
-jest.mock("@actions/github");
+jest.mock("@actions/github", () => ({
+  __esModule: true,
+  context: {},
+  getOctokit: jest.fn(),
+}));
 
 describe("Close Pull Request", () => {
   let mockOctokit;
