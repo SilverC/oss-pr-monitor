@@ -22,7 +22,7 @@
   "homepage": "https://github.com/SilverC/oss-pr-monitor#readme",
   "dependencies": {
     "@actions/core": "^2.0.3",
-    "@actions/github": "^8.0.1"
+    "@actions/github": "^9.1.1"
   },
   "devDependencies": {
     "@babel/core": "^7.26.9",
