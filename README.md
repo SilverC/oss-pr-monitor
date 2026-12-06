@@ -23,3 +23,7 @@ dependencies on patched releases while their parent packages still request older
 major versions. Remove these overrides once the upstream ranges accept the
 patched versions, and rerun the full test, coverage, and bundle checks.
 
+
+Dependabot opens npm security fixes. Plan major toolkit and Babel migrations
+with their required code and tooling changes. GitHub Actions updates continue
+weekly, and CI audits the complete locked dependency graph on each change.
