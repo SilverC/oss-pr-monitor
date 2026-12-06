@@ -9,6 +9,8 @@ updates:
       interval: "weekly"
   - package-ecosystem: "npm"
     directory: "/"
+    # Security updates continue; version migrations are planned separately.
+    open-pull-requests-limit: 0
     schedule:
       interval: "weekly"
 
